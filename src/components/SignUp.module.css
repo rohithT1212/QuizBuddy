@@ -43,9 +43,110 @@
 }
 
 .card label {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   padding: 8px 0;
   cursor: pointer;
+}
+
+.feedbackIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.feedbackIcon.correct {
+  color: #22c55e;
+}
+
+.feedbackIcon.wrong {
+  color: #ef4444;
+}
+
+.card input[type="radio"]:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Feedback badge styles */
+.feedbackBadge {
+  display: inline-block;
+  margin-left: auto;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badgeCorrect {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #22c55e;
+}
+
+.badgeWrong {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #ef4444;
+}
+
+.badgeHint {
+  background: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #3b82f6;
+}
+
+/* Option highlighting */
+.optionCorrect {
+  background: rgba(34, 197, 94, 0.08);
+  border: 2px solid #22c55e !important;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+
+.optionCorrect label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.optionWrong {
+  background: rgba(239, 68, 68, 0.08);
+  border: 2px solid #ef4444 !important;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+
+.optionWrong label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.optionHint {
+  background: rgba(59, 130, 246, 0.08);
+  border: 2px solid #3b82f6 !important;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+
+.optionHint label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.optionText {
+  flex: 1;
+  display: inline-block;
 }
 
 .button,
@@ -177,6 +278,18 @@
 .paletteBtn.currentQ {
   outline: 2px solid var(--text);
   outline-offset: 1px;
+}
+
+.paletteBtn.correct {
+  background: #22c55e;
+  border-color: #22c55e;
+  color: #fff;
+}
+
+.paletteBtn.wrong {
+  background: #ef4444;
+  border-color: #ef4444;
+  color: #fff;
 }
 
 .legend {

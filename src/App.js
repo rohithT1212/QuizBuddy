@@ -1,3 +1,4 @@
+import Landing from "./components/Landing";
 import SignUp from "./components/SignUp";
 import Login from "./components/Login";
 import Modules from "./components/Modules";
@@ -32,7 +33,7 @@ function App() {
             <Route path="/admin" element={<Admin />} />
           </Route>
         </Route>
-        <Route path="/" element={<SignUp />} />
+        <Route path="/" element={<Landing />} />
       </Routes>
     </>
   );

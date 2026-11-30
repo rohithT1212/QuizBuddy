@@ -61,6 +61,22 @@ $$;
 revoke all on function public.admin_add_questions(bigint, jsonb, boolean) from public, anon;
 grant execute on function public.admin_add_questions(bigint, jsonb, boolean) to authenticated;
 
--- 4) Make yourself the first admin (replace the email, then run this line):
+-- 4) Check if a selected answer is correct and return the correct answer (for immediate feedback during test-taking).
+create or replace function public.check_answer(
+  p_question_id bigint,
+  p_selected char
+) returns jsonb
+language sql stable security definer set search_path = public as $$
+  select jsonb_build_object(
+    'is_correct', correct_option = p_selected,
+    'correct_option', correct_option
+  )
+  from public.questions
+  where id = p_question_id;
+$$;
+revoke all on function public.check_answer(bigint, char) from public, anon;
+grant execute on function public.check_answer(bigint, char) to authenticated;
+
+-- 5) Make yourself the first admin (replace the email, then run this line):
 -- update public.profiles set is_admin = true
 --   where id = (select id from auth.users where email = 'you@example.com');
