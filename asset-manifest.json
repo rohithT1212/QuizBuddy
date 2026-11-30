@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/QuizBuddy/static/css/main.bb6ac143.css",
-    "main.js": "/QuizBuddy/static/js/main.e2d2aa64.js",
+    "main.css": "/QuizBuddy/static/css/main.a7689a22.css",
+    "main.js": "/QuizBuddy/static/js/main.ed36bc09.js",
     "static/js/238.891a40b4.chunk.js": "/QuizBuddy/static/js/238.891a40b4.chunk.js",
     "static/media/user.svg": "/QuizBuddy/static/media/user.7b8ea891ea289b003e47d5a0b63eb090.svg",
     "static/media/email.svg": "/QuizBuddy/static/media/email.9342ad3632f2adfe359656c3f7591b7b.svg",
@@ -11,12 +11,12 @@
     "static/media/logo.svg": "/QuizBuddy/static/media/logo.2fbc242cf90a2a2e2acc929ecd274f71.svg",
     "static/media/check.svg": "/QuizBuddy/static/media/check.6b6350a4feeebacef223.svg",
     "static/media/tik.svg": "/QuizBuddy/static/media/tik.02de272a9323ceb46038.svg",
-    "main.bb6ac143.css.map": "/QuizBuddy/static/css/main.bb6ac143.css.map",
-    "main.e2d2aa64.js.map": "/QuizBuddy/static/js/main.e2d2aa64.js.map",
+    "main.a7689a22.css.map": "/QuizBuddy/static/css/main.a7689a22.css.map",
+    "main.ed36bc09.js.map": "/QuizBuddy/static/js/main.ed36bc09.js.map",
     "238.891a40b4.chunk.js.map": "/QuizBuddy/static/js/238.891a40b4.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.bb6ac143.css",
-    "static/js/main.e2d2aa64.js"
+    "static/css/main.a7689a22.css",
+    "static/js/main.ed36bc09.js"
   ]
 }
